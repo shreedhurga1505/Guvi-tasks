@@ -1,0 +1,58 @@
+1️. Common Manual Testing Techniques:
+Manual testing techniques help testers create effective test cases to find defects without using automation tools.
+A. Equivalence Partitioning (EP)
+• Definition: Divide input data into valid and invalid groups so that testing one value from each group is enough.
+• Example:
+Suppose a form accepts ages 18 to 60.
+o Valid partition: 18–60 → test with 25
+o Invalid partitions: <18 and >60 → test with 17 and 61
+This reduces test cases while maintaining coverage.
+
+B. Boundary Value Analysis (BVA)
+• Definition: Test values at the edges of valid and invalid input ranges since most errors occur at boundaries.
+• Example:
+For input range 1–100:
+Test with 0, 1, 2, 99, 100, and 101
+→ Ensures correct handling at lower and upper limits.
+
+C. Decision Table Testing
+• Definition: Test all possible combinations of inputs and conditions using a table.
+• Example:
+A loan system grants approval only if both conditions are true:
+
+o Salary > ₹50,000
+o Experience > 5 years
+
+Rule Salary > 50k Experience > 5 Loan Approved
+
+1 No No No
+2 Yes No No
+3 No Yes No
+4 Yes Yes ✅ Yes
+
+• → This ensures you don’t miss any logical combinations.
+
+
+
+
+Future of manual testing in the age of AI:
+
+The future of manual testing in the age of AI is not about being replaces. It's about evolving and transforming the role of manual testers.
+Through AI, testers can be able to perform the repetitive task like test case generation, test execution and basic automations.
+
+With help of AI, manual testers can be able to focus on more complex and other activities.
+
+AI will become powerful tool that support testers, allowing them to prioritize critical issues and bring human insight to areas AI will miss to identified those issues
+
+With help of AI, Manual testers will shift from normal validation tasks to identifying the edge cases and evaluating software from real world prespective.
+
+There will be a growing synergy between manual testers and AI. Testers will contribute to training and refining AI models, ensuring they align with actual user needs.
+
+AI will help manual testers to more efficient by offering insights through data analysis, defect predication and test prioritization.
+
+The manual tester key areas are exploratory testing where unexpected issues may come. UI and accessibility testing which requires manual testers to assess user-friendliness and domain specific testing where industry knowledge is critical.
+
+Also the manual testers will need to upskill in areas like data analysis,AI collaboration and communications.
+
+The future of manual testing is not just secure but its vital as it blends the precision of AI with the understanding that only human can provides.
+
